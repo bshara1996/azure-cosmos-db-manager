@@ -1,0 +1,81 @@
+[
+  {
+    "id": "1",
+    "BusinessName": "Tech Solutions Ltd.",
+    "Products": [
+      {
+        "ProductId": 1,
+        "ProductName": "Laptop",
+        "Price": 3500
+      },
+      {
+        "ProductId": 2,
+        "ProductName": "Wireless Mouse",
+        "Price": 120
+      }
+    ],
+    "Branches": [
+      {
+        "BranchId": 101,
+        "BranchAddress": "123 Main Street, Tel Aviv",
+        "PhoneNumber": "03-1234567"
+      },
+      {
+        "BranchId": 102,
+        "BranchAddress": "456 Herzl Boulevard, Haifa",
+        "PhoneNumber": "04-9876543"
+      }
+    ]
+  },
+  {
+    "id": "2",
+    "BusinessName": "Gadget World",
+    "Products": [
+      {
+        "ProductId": 3,
+        "ProductName": "Smartphone",
+        "Price": 2000
+      },
+      {
+        "ProductId": 4,
+        "ProductName": "Tablet",
+        "Price": 1500
+      }
+    ],
+    "Branches": [
+      {
+        "BranchId": 201,
+        "BranchAddress": "789 Jabotinsky Street, Rishon Lezion",
+        "PhoneNumber": "03-7654321"
+      }
+    ]
+  },
+  {
+    "id": "3",
+    "BusinessName": "Office Supplies Inc.",
+    "Products": [
+      {
+        "ProductId": 5,
+        "ProductName": "Printer",
+        "Price": 700
+      },
+      {
+        "ProductId": 6,
+        "ProductName": "Desk Chair",
+        "Price": 850
+      }
+    ],
+    "Branches": [
+      {
+        "BranchId": 301,
+        "BranchAddress": "10 Rothschild Boulevard, Jerusalem",
+        "PhoneNumber": "02-8765432"
+      },
+      {
+        "BranchId": 302,
+        "BranchAddress": "15 Begin Road, Be'er Sheva",
+        "PhoneNumber": "08-5432109"
+      }
+    ]
+  }
+]

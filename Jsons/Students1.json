@@ -1,0 +1,80 @@
+[
+  {
+    "id": "S001",
+    "FirstName": "John",
+    "LastName": "Doe",
+    "Addresses": [
+      {
+        "City": "New York",
+        "Street": "5th Avenue",
+        "HouseNumber": 101
+      }
+    ],
+    "Courses": [
+      {
+        "CourseName": "Math",
+        "Teacher": "Mr. Smith",
+        "Grade": 85,
+        "Rate": 4
+      },
+      {
+        "CourseName": "English",
+        "Teacher": "Mrs. Johnson",
+        "Grade": 90,
+        "Rate": 5
+      }
+    ]
+  },
+  {
+    "id": "S002",
+    "FirstName": "Jane",
+    "LastName": "Doe",
+    "Addresses": [
+      {
+        "City": "Los Angeles",
+        "Street": "Sunset Blvd",
+        "HouseNumber": 202
+      }
+    ],
+    "Courses": [
+      {
+        "CourseName": "Math",
+        "Teacher": "Mr. Smith",
+        "Grade": 78,
+        "Rate": 3
+      },
+      {
+        "CourseName": "Science",
+        "Teacher": "Dr. Brown",
+        "Grade": 88,
+        "Rate": 4
+      }
+    ]
+  },
+  {
+    "id": "S003",
+    "FirstName": "Sam",
+    "LastName": "Wilson",
+    "Addresses": [
+      {
+        "City": "Chicago",
+        "Street": "Michigan Avenue",
+        "HouseNumber": 303
+      }
+    ],
+    "Courses": [
+      {
+        "CourseName": "History",
+        "Teacher": "Mr. Lee",
+        "Grade": 92,
+        "Rate": 5
+      },
+      {
+        "CourseName": "Math",
+        "Teacher": "Mr. Smith",
+        "Grade": 88,
+        "Rate": 4
+      }
+    ]
+  }
+]

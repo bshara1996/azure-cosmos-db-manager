@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<configuration>
+    <startup> 
+        <supportedRuntime version="v4.0" sku=".NETFramework,Version=v4.7.2" />
+    </startup>
+	<appSettings>
+		<!-- User's Details -->
+		<add key="ID" value="YOUR_ID_HERE"/>
+		<add key="Name" value="YOUR_NAME_HERE"/>
+
+		<!-- Connection Settings -->
+		<add key="ConnectionSource" value="Azure Portal"/> <!-- Options: Emulator, Azure Portal -->
+		<add key="URI" value="YOUR_COSMOS_DB_URI_HERE"/>
+		<add key="PrimaryKey" value="YOUR_PRIMARY_KEY_HERE"/>
+	</appSettings>
+</configuration>

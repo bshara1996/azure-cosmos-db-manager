@@ -1,0 +1,92 @@
+[
+  {
+    "id": "1",
+    "DiskName": "Ultimate Collection",
+    "ArtistName": "Top Artist",
+    "ReleaseYear": 2025,
+    "Language": "English",
+    "Songs": [
+      {
+        "SongName": "Track One",
+        "Duration": 3.45,
+        "Composer": "John Doe",
+        "Genre": "Pop",
+        "Lyrics": "These are the lyrics for track one."
+      },
+      {
+        "SongName": "Track Two",
+        "Duration": 4.12,
+        "Composer": "Jane Smith",
+        "Genre": "Rock",
+        "Lyrics": "These are the lyrics for track two."
+      },
+      {
+        "SongName": "Track Three",
+        "Duration": 5.20,
+        "Composer": "Alex Johnson",
+        "Genre": "Jazz",
+        "Lyrics": "These are the lyrics for track three."
+      }
+    ]
+  },
+  {
+    "id": "2",
+    "DiskName": "Summer Vibes",
+    "ArtistName": "Cool Artist",
+    "ReleaseYear": 2023,
+    "Language": "Spanish",
+    "Songs": [
+      {
+        "SongName": "Salsa Fiesta",
+        "Duration": 4.30,
+        "Composer": "Carlos Ruiz",
+        "Genre": "Salsa",
+        "Lyrics": "Baila la salsa toda la noche."
+      },
+      {
+        "SongName": "Tropical Breeze",
+        "Duration": 3.50,
+        "Composer": "Maria Garcia",
+        "Genre": "Reggaeton",
+        "Lyrics": "Feel the tropical breeze, sway with the rhythm."
+      },
+      {
+        "SongName": "Cielo Azul",
+        "Duration": 4.15,
+        "Composer": "Juan Perez",
+        "Genre": "Bossa Nova",
+        "Lyrics": "Bajo el cielo azul, nos encontramos."
+      }
+    ]
+  },
+  {
+    "id": "3",
+    "DiskName": "Rock Legends",
+    "ArtistName": "Rock Band",
+    "ReleaseYear": 2022,
+    "Language": "Hebrew",
+    "Songs": [
+      {
+        "SongName": "Electric Storm",
+        "Duration": 4.50,
+        "Composer": "Eddie Clark",
+        "Genre": "Rock",
+        "Lyrics": "The storm rages on, electric and wild."
+      },
+      {
+        "SongName": "Fading Lights",
+        "Duration": 5.10,
+        "Composer": "Sarah Williams",
+        "Genre": "Alternative",
+        "Lyrics": "The lights are fading, but we keep moving forward."
+      },
+      {
+        "SongName": "Heart of Steel",
+        "Duration": 3.40,
+        "Composer": "Tommy Lee",
+        "Genre": "Hard Rock",
+        "Lyrics": "With a heart of steel, we never break."
+      }
+    ]
+  }
+]
